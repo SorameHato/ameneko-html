@@ -75,8 +75,8 @@ def has_t_param(target):
 
 
 def file_for(path, viewer=False):
-    if path in ("/200B", "/200B.html", "/200b", "/200b.html"):
-        return ROOT / "index.html"
+    # if path in ("/200B", "/200B.html", "/200b", "/200b.html"):
+    #     return ROOT / "index.html"
     if path in ("/l", "/l.html"):
         if viewer:
             return ROOT / "l-view.html"
